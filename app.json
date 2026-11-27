@@ -1,0 +1,31 @@
+{
+  "id": "bark-server",
+  "recipe": "bark-server-v1",
+  "version": "2.4.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-bark-server#readme",
+  "official": "https://github.com/Finb/bark-server",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "Bark Server",
+      "auth": "Bark contributors",
+      "descript": "Host the server for your Bark push notifications.",
+      "important": "The API listens on NAS loopback port 19560. Use a private HTTPS reverse proxy for your iPhone.",
+      "release_note": "Initial TOS package for Bark Server 2.4.0."
+    },
+    "zh-cn": {
+      "name": "Bark Server",
+      "auth": "Bark 贡献者",
+      "descript": "在 NAS 上部署 Bark 推送服务。",
+      "important": "API 监听 NAS 回环端口 19560。iPhone 可通过私有 HTTPS 反向代理访问。",
+      "release_note": "Bark Server 2.4.0 的首个 TOS 安装包。"
+    }
+  }
+}
